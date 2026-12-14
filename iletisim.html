@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İletişim - Moonspell Magic Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/iletisim.js"></script>
+</head>
+<body>
+  <header class="ust-cubuk">
+    <div class="kapsayici ust-cubuk-ici">
+      <a href="index.html" class="marka">Moonspell Magic Cafe</a>
+      <button type="button" class="mobil-menu-butonu" aria-label="Menüyü aç veya kapat">☰ Sayfalar</button>
+      <nav class="ust-menu">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="menu.html">Menü <span class="sepet-sayaci">(0)</span></a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="iletisim.html" class="aktif">İletişim</a>
+      </nav>
+      <button type="button" class="tema-butonu">Koyu tema</button>
+    </div>
+  </header>
+
+  <main class="kapsayici bolum">
+    <h1>İletişim ve Masa Ayırtma</h1>
+
+    <section class="iletisim-bilgileri kart">
+      <h2>Bize Ulaşın</h2>
+      <p><strong>Adres:</strong> Damlataş Sahil Yolu No: 21, Alanya / Antalya</p>
+      <p><strong>Telefon:</strong> +90 242 777 888 99</p>
+      <p><strong>Çalışma Saatleri:</strong> Her gün 08:00 - 23:00</p>
+      <p><strong>E-posta:</strong> <a href="mailto:bilgi@moonspellmagic.example.com">bilgi@moonspellmagic.example.com</a></p>
+    </section>
+
+    <section class="bolum">
+      <h2>Masa Ayırtma Formu</h2>
+      <ul class="hata-listesi gizli"></ul>
+
+      <form class="rezervasyon-formu" id="rezervasyon-formu">
+        <div class="form-grubu">
+          <label for="ad-soyad">Ad Soyad</label>
+          <input type="text" id="ad-soyad" name="adSoyad" required>
+        </div>
+
+        <div class="form-grubu">
+          <label for="eposta">E-posta</label>
+          <input type="email" id="eposta" name="eposta" required>
+        </div>
+
+        <div class="form-grubu">
+          <label for="tarih">Tarih</label>
+          <input type="date" id="tarih" name="tarih" required>
+        </div>
+
+        <div class="form-grubu">
+          <label for="kisi-sayisi">Kişi sayısı</label>
+          <input type="number" id="kisi-sayisi" name="kisiSayisi" required>
+        </div>
+
+        <div class="form-grubu">
+          <label for="not">Not (İsteğe bağlı)</label>
+          <textarea id="not" name="not" rows="3"></textarea>
+          <span class="karakter-sayaci">0 / 200</span>
+        </div>
+
+        <div class="form-grubu onay-grubu">
+          <input type="checkbox" id="onay" name="onay" required>
+          <label for="onay">Kişisel verilerimin rezervasyon için kullanılmasını kabul ediyorum.</label>
+        </div>
+
+        <button type="submit" class="buton birincil">Masa Talebi Gönder</button>
+      </form>
+
+      <p class="onay-mesaji gizli"></p>
+
+      <section class="son-talepler-alani">
+        <h2>Son taleplerim</h2>
+        <div class="son-talepler-listesi"></div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="alt-bilgi">
+    <div class="kapsayici">
+      <p>Adres: Damlataş Sahil Yolu No: 21, Alanya / Antalya | Çalışma Saatleri: 08:00 - 23:00</p>
+      <p>BPR103 Ödev 1 | Kardelen Bayram | 260053004</p>
+    </div>
+  </footer>
+</body>
+</html>

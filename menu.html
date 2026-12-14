@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menü - Moonspell Magic Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/menu.js"></script>
+</head>
+<body>
+  <header class="ust-cubuk">
+    <div class="kapsayici ust-cubuk-ici">
+      <a href="index.html" class="marka">Moonspell Magic Cafe</a>
+      <button type="button" class="mobil-menu-butonu" aria-label="Menüyü aç veya kapat">☰ Sayfalar</button>
+      <nav class="ust-menu">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="menu.html" class="aktif">Menü <span class="sepet-sayaci">(0)</span></a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="iletisim.html">İletişim</a>
+      </nav>
+      <button type="button" class="tema-butonu">Koyu tema</button>
+    </div>
+  </header>
+
+  <main class="kapsayici bolum">
+    <h1>Menümüz ve Sipariş Sepeti</h1>
+
+    <section class="filtre-alani">
+      <div class="kategori-butonlari"></div>
+      <div class="ek-filtreler">
+        <button type="button" class="filtre-butonu vejetaryen-butonu">Yalnızca vejetaryen</button>
+        <div class="arama-kutusu">
+          <label for="urun-arama">Menüde ara:</label>
+          <input type="search" id="urun-arama" placeholder="Ürün adı veya açıklama...">
+        </div>
+      </div>
+      <p class="ozet-satiri">Yükleniyor...</p>
+    </section>
+
+    <div class="menu-ve-sepet-duzeni">
+      <section class="menu-listesi-alani">
+        <div class="urun-izgarasi"></div>
+        <p class="bos-sonuc-mesaji gizli">Aradığınız özelliklerde ürün bulunamadı.</p>
+      </section>
+
+      <aside class="sepet-kutusu">
+        <h2>Sepetim</h2>
+        <div class="sepet-icerik"></div>
+        <p class="sepet-uyari"></p>
+        <div class="sepet-alt">
+          <p class="sepet-ozet">Toplam: 0 ürün - 0 TL</p>
+          <button type="button" class="buton ikincil sepeti-bosalt-butonu">Sepeti boşalt</button>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="alt-bilgi">
+    <div class="kapsayici">
+      <p>Adres: Damlataş Sahil Yolu No: 21, Alanya / Antalya | Çalışma Saatleri: 08:00 - 23:00</p>
+      <p>BPR103 Ödev 1 | Kardelen Bayram | 260053004</p>
+    </div>
+  </footer>
+</body>
+</html>
